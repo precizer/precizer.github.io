@@ -6,3 +6,25 @@
 .site-footer-credits {
   display: none;
 }
+
+.terminal-output {
+	.output-added {
+		color: #22863a;
+	}
+
+	.output-deleted {
+		color: #0366d6;
+	}
+
+	.output-mismatch {
+		color: #b35a00;
+	}
+
+	.output-rehashed {
+		color: #8a6700;
+	}
+
+	.output-ignored {
+		color: #6a737d;
+	}
+}
